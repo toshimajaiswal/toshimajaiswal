@@ -102,6 +102,16 @@ Databases              ████████░░░░░░░
 - Aimed to enhance accuracy, fairness, and robustness in NLP evaluation
 
 # 🚀 Featured Projects
+
+
+## 🔍 ResearchMind – AI Research Assistant (RAG Chatbot)
+
+- Tech: Python, Streamlit, FAISS, Groq LLMs, BGE Embeddings, PyMuPDF
+
+- Built a RAG chatbot that answers questions from uploaded research PDFs, citing the paper & page for each answer
+
+- Added live DuckDuckGo web search, follow-up query rewriting & concise/detailed answer modes
+
 ## 🏥 Insurance Premium Prediction
 
 - Tech: Python, Pandas, NumPy, Scikit-Learn
