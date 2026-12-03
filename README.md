@@ -6,7 +6,7 @@
 <!-- TYPING INTRO -->
 <p align="center">
   <a href="https://github.com/toshimajaiswal">
-    <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=FF7A00&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer+%7C+MSc+Data+Science+Student;Machine+Learning+%7C+NLP+%7C+Deep+Learning;Turning+data+into+insights+and+intelligent+systems" />
+    <img src="https://readme-typing-svg.herokuapp.com?size=22&duration=3000&color=FF7A00&center=true&vCenter=true&width=650&lines=Aspiring+AI+Engineer+%7C+MSc+Data+Science;Machine+Learning+%7C+NLP+%7C+Deep+Learning;Turning+data+into+insights+and+intelligent+systems" />
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 
 ## ⚡ About Me  
 
-- 🎓 **M.Sc in Data Science** (Pursuing) – CHRIST (Deemed to be University)  
+- 🎓 **M.Sc in Data Science**  – CHRIST (Deemed to be University)  
 - 📚 **B.Sc (Hons.) in Economics** – The Heritage College  
 - 🤖 Skilled in **Machine Learning, Deep Learning, NLP & Statistical Modelling**  
 - 🔬 Expertise in **EDA, feature engineering, model evaluation & optimization**  
